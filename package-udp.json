@@ -1,0 +1,17 @@
+{
+  "name": "udp-gesture-server",
+  "version": "1.0.0",
+  "description": "UDP server to receive ESP32 gestures and forward to React app",
+  "main": "udp-server.js",
+  "scripts": {
+    "start": "node udp-server.js",
+    "dev": "nodemon udp-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
